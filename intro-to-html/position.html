@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>posision practice</title>
+</head>
+<body style="height: 1000px; padding-top: 50px;">
+<!-- position: static; (default) - the element is positioned according to the normal flow of the document.
+// position: relative; - the element is positioned relative to its normal position.
+// position: absolute; - the element is positioned relative to its nearest positioned ancestor (instead of positioned relative to the viewport, like fixed).
+// position: fixed; - the element is positioned relative to the browser window, and it will-->
+    <div style="position: fixed;
+    left: 15px;
+    right:20px;
+    top:0px;
+    background-color: blue;
+    ">header</div>
+    <div style=" background-color: darkcyan; height: 100px; width:100px;  ">
+        <div style="background-color: yellow; position:absolute; z-index:1;">one</div>
+        <div>two</div>
+    </div>
+</body>
+</html>
